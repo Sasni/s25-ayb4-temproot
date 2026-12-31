@@ -1,0 +1,10 @@
+s25-ayb4-temproot
+
+Derived from Root My Galaxy Payloads
+(https://github.com/BuSung-dev/Root-My-Galaxy-Payloads),
+licensed under the Apache License, Version 2.0.
+
+Modifications for the Samsung Galaxy S25 SM-S931B firmware S931BXXU1AYB4:
+  - new target: src/targets/pa1q-S931BXXU1AYB4/target.h, p0_fingerprint.h
+  - retry/clean-state changes: src/main.c, src/slide_app.c, src/preload.c, src/common.h
+  - Makefile: MINGW toolchain path support

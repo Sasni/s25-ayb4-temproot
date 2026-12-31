@@ -1,0 +1,49 @@
+name: Port request
+description: Request a TEMPRoot (CVE-2026-43499) port for another Samsung device / build
+title: "Port request: <Device> (<model>) kernel <kernel version>"
+labels: ["port request"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for your interest. The payload is build-specific: a port needs the exact
+        firmware build, the matching kernel and the device config.
+        Please fill in everything you can - fields marked with * are required.
+  - type: input
+    id: device
+    attributes:
+      label: Device (marketing name) *
+      placeholder: e.g. Galaxy S25
+    validations:
+      required: true
+  - type: input
+    id: model
+    attributes:
+      label: Model *
+      placeholder: e.g. SM-S931B
+    validations:
+      required: true
+  - type: input
+    id: codename
+    attributes:
+      label: Codename (ro.product.device)
+      placeholder: e.g. pa1q
+  - type: input
+    id: build
+    attributes:
+      label: Build number (ro.build.display.id) *
+      placeholder: e.g. S931BXXU1AYB4
+    validations:
+      required: true
+  - type: input
+    id: kernel
+    attributes:
+      label: Kernel version (uname -r) *
+      placeholder: e.g. 6.6.30-android15-8-30455426-abogkiS931BXXU1AYB4-4k
+    validations:
+      required: true
+  - type: textarea
+    id: notes
+    attributes:
+      label: Anything else
+      placeholder: bootloader state, how you get ADB access, boot.img availability, etc.
